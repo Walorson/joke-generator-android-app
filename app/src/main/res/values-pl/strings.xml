@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Generator Żartów</string>
+    <string name="title">Żart na dzisiaj</string>
+    <string name="lang_default">Systemowy</string>
+    <string name="lang_polish" translatable="false">Polski</string>
+    <string name="lang_english" translatable="false">English</string>
+    <string name="button_label">Wylosuj żart</string>
+    <string name="greeting">Siema, %1$s! Oto twój żart numer %2$d.</string>
+
+    <string-array name="jokes">
+        <item>Przychodzi koń do baru i mówi do barmana obedrę cię ze skóry</item>
+        <item>Czemu pociągi się ze sobą nie zdeżają? Bo jadą pokolei XD</item>
+        <item>Co oddziela człowieka od małpy? Morze śródziemne</item>
+        <item>Jak zasmucić hydraulika? Zabić mu rodzinę</item>
+    </string-array>
+
+    <plurals name="stats">
+        <item quantity="one">Obejrzano %1$d żart</item>
+        <item quantity="few">Obejrzano %1$d żarty</item>
+        <item quantity="many">Obejrzano %1$d żartów</item>
+        <item quantity="other">Obejrzano %1$d żartów</item>
+    </plurals>
+</resources>

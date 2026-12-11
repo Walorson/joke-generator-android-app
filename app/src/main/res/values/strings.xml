@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Joke Generator</string>
+    <string name="title">Joke of the Day</string>
+    <string name="lang_default">System</string>
+    <string name="lang_polish" translatable="false">Polski</string>
+    <string name="lang_english" translatable="false">English</string>
+    <string name="button_label">Draw a joke</string>
+    <string name="greeting">Hi, %1$s! Here is your joke no. %2$d.</string>
+
+    <string-array name="jokes">
+        <item>A horse came to the bar and said to the barman Whisky cola please</item>
+        <item>A horse came to the bar and said to the barman Whisky cola please</item>
+        <item>A horse came to the bar and said to the barman Whisky cola please</item>
+        <item>A horse came to the bar and said to the barman Whisky cola please</item>
+    </string-array>
+
+    <plurals name="stats">
+        <item quantity="one">You have seen %1$d joke</item>
+        <item quantity="few">You have seen %1$d jokes</item>
+        <item quantity="many">You have seen %1$d jokes</item>
+        <item quantity="other">You have seen %1$d jokes</item>
+    </plurals>
+</resources>
